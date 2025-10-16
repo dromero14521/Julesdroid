@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+   In this file you can specify which parts of your application's data you want to be backed up.
+   Android's Auto Backup feature is enabled by default, and it backs up most of your app's data.
+
+   You can find more information about this feature and how to configure it at:
+   https://developer.android.com/guide/topics/data/autobackup
+    -->
+</full-backup-content>
